@@ -113,7 +113,6 @@
 )
 
 ;; Public Functions
-
 ;; Update timestamp (in production, this could be called by an oracle or time-keeper)
 (define-public (update-timestamp (new-timestamp uint))
   (begin
