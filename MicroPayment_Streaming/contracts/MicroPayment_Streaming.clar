@@ -181,7 +181,6 @@
     (var-set stream-nonce (+ stream-id u1))
     (ok stream-id))
 )
-
 ;; Withdraw from stream
 (define-public (withdraw-from-stream (stream-id uint))
   (let (
