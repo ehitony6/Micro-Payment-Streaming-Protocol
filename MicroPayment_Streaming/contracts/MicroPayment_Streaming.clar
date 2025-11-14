@@ -211,7 +211,6 @@
     
     (ok withdrawable))
 )
-
 ;; Cancel stream
 (define-public (cancel-stream (stream-id uint))
   (let (
