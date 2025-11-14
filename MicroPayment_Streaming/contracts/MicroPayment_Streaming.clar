@@ -47,7 +47,6 @@
 )
 
 ;; Private Functions
-
 (define-private (get-stream-count (user principal))
   (default-to u0 
     (get count (map-get? user-stream-count { user: user })))
