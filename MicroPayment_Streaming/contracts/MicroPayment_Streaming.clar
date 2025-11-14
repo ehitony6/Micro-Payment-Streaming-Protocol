@@ -256,7 +256,6 @@
     
     (ok true))
 )
-
 ;; Get stream details with calculated amounts
 (define-read-only (get-stream-details (stream-id uint))
   (match (map-get? streams { stream-id: stream-id })
