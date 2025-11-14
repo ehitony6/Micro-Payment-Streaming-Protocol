@@ -122,7 +122,6 @@
     (var-set current-timestamp new-timestamp)
     (ok true))
 )
-
 ;; Create a new payment stream
 (define-public (create-stream 
   (recipient principal)
